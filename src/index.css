@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+/* Premium technology background */
+
+.landing {
+  position: relative;
+  background:
+    radial-gradient(
+      circle at 8% 15%,
+      rgba(237, 28, 36, 0.10),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 90% 85%,
+      rgba(35, 65, 110, 0.10),
+      transparent 28%
+    ),
+    linear-gradient(135deg, #ffffff, #f4f6fa);
+}
+
+.landing::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  top: 100px;
+  left: -150px;
+  border-radius: 50%;
+  background: rgba(237, 28, 36, 0.07);
+  filter: blur(65px);
+  pointer-events: none;
+}
+
+.landing::after {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  right: -130px;
+  bottom: 30px;
+  border-radius: 50%;
+  background: rgba(35, 65, 110, 0.08);
+  filter: blur(65px);
+  pointer-events: none;
+}
+
+.navbar,
+.hero {
+  position: relative;
+  z-index: 1;
+}
+     
